@@ -9,20 +9,22 @@ public class calculadora {
         double valor1, valor2, resultado;
         int opcao;
 
-        Scanner scanner = new Scanner(System.in);
+        Scanner ler = new Scanner(System.in);
 
         System.out.print("Digite o primeiro valor: ");
-        valor1 = scanner.nextDouble();
+        valor1 = ler.nextDouble();
 
         System.out.print("Digite o segundo valor: ");
-        valor2 = scanner.nextDouble();
+        valor2 = ler.nextDouble();
 
         System.out.println("Escolha a operação:");
         System.out.println("1 - Soma");
         System.out.println("2 - Subtração");
         System.out.println("3 - Multiplicação");
         System.out.println("4 - Divisão");
-        opcao = scanner.nextInt();
+        opcao = ler.nextInt();
+        
+        ler.close();
 
         switch (opcao) {
             case 1:
@@ -53,6 +55,6 @@ public class calculadora {
                 System.out.println("Opção inválida!");
         }
 
-        scanner.close();
+        
 	}
 }

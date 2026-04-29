@@ -9,10 +9,10 @@ public class estacaodoano {
 		int mes;
 		String estacao;
 
-		Scanner scanner = new Scanner(System.in);
+		Scanner ler = new Scanner(System.in);
 
 		System.out.print("Digite o número do mês: ");
-		mes = scanner.nextInt();
+		mes = ler.nextInt();
 
 		switch (mes) {
 		case 12:
@@ -44,7 +44,8 @@ public class estacaodoano {
 		}
 
 		System.out.println("Estação do ano: " + estacao);
+		ler.close();
 
-		scanner.close();
+		
 	}
 }
